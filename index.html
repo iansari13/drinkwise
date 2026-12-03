@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DrinkWise — Smart Hydration & Water Reminder</title>
+  <title>DrinkWise: Hydration Tracker 💧</title>
   <style>
     :root {
       --primary: #0077b6;
@@ -12,7 +12,6 @@
       --surface: #ffffff;
       --text: #0f172a;
       --muted: #475569;
-      --pro-accent: #f59e0b;
     }
     * {
       box-sizing: border-box;
@@ -68,8 +67,14 @@
       text-align: center;
       box-shadow: 0 12px 30px rgba(0, 119, 182, 0.2);
     }
+    .hero-icon {
+      font-size: 3.2rem;
+      margin-bottom: 10px;
+      display: inline-block;
+      filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.15));
+    }
     .hero h1 {
-      font-size: 2.4rem;
+      font-size: 2.5rem;
       margin-bottom: 14px;
       letter-spacing: -0.5px;
     }
@@ -127,7 +132,7 @@
       background: rgba(255, 255, 255, 0.16);
       color: #fff;
       border: 1.5px solid rgba(255, 255, 255, 0.65);
-      padding: 14px 26px;
+      padding: 14px 24px;
       border-radius: 14px;
       font-weight: 700;
       text-decoration: none;
@@ -278,7 +283,8 @@
     </header>
 
     <section class="hero">
-      <h1>Build a Daily Hydration Habit Effortlessly</h1>
+      <div class="hero-icon">💧</div>
+      <h1>DrinkWise</h1>
       <p>Your intelligent daily hydration companion with climate-aware ICMR/NIN &amp; NASEM goals, virtual plant mascot, smart reminders, and Wear OS synchronization.</p>
       <div class="hero-actions">
         <!-- Replace YOUR_PACKAGE_NAME with your Google Play applicationId -->
@@ -360,4 +366,3 @@
         <div class="plan-title">DrinkWise Free</div>
         <div class="plan-sub">Core daily hydration tracking with zero ads</div>
         <ul class="plan-list">
-          <li>Interactive 3D Wave Gauge &amp; haptics</li>
