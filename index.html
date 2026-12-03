@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DrinkWise: Intelligent daily hydration companion with climate-aware ICMR/NIN & NASEM goals, virtual plant mascot, smart reminders, and Wear OS sync." />
   <title>DrinkWise: Hydration Tracker 💧</title>
   <style>
     :root {
@@ -12,6 +13,10 @@
       --card-bg: #ffffff;
       --text: #0f172a;
       --muted: #475569;
+      --border: #bae6fd;
+      --warning-bg: #fffbeb;
+      --warning-border: #fde68a;
+      --warning-text: #92400e;
     }
 
     * {
@@ -27,9 +32,42 @@
       line-height: 1.6;
     }
 
+    /* Top Navigation for Quick Policy Access */
+    nav {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1.25rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-brand {
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: var(--primary-dark);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
     header {
       text-align: center;
-      padding: 4rem 1.5rem 3rem;
+      padding: 2.5rem 1.5rem 3rem;
       max-width: 800px;
       margin: 0 auto;
     }
@@ -51,6 +89,13 @@
       margin-bottom: 2rem;
     }
 
+    .cta-group {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
     .btn-primary {
       display: inline-block;
       background-color: var(--primary);
@@ -67,10 +112,27 @@
       background-color: var(--primary-dark);
     }
 
+    .btn-secondary {
+      display: inline-block;
+      background-color: #ffffff;
+      color: var(--primary-dark);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      padding: 0.9rem 1.8rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 1.05rem;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      background-color: #e0f2fe;
+    }
+
     .features-container {
       max-width: 1100px;
       margin: 0 auto;
-      padding: 2rem 1.5rem 4rem;
+      padding: 2rem 1.5rem 3rem;
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 1.5rem;
@@ -99,12 +161,65 @@
       font-size: 0.98rem;
     }
 
+    /* Google Play Compliance & Transparency Section */
+    .compliance-container {
+      max-width: 1100px;
+      margin: 0 auto 3.5rem;
+      padding: 0 1.5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .info-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 1.5rem;
+      border-radius: 0.85rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .info-box h4 {
+      color: var(--text);
+      font-size: 1.05rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .disclaimer-box {
+      background: var(--warning-bg);
+      border: 1px solid var(--warning-border);
+      color: var(--warning-text);
+    }
+
+    .disclaimer-box h4 {
+      color: #78350f;
+    }
+
     footer {
-      text-align: center;
-      padding: 2rem 1.5rem;
-      border-top: 1px solid #bae6fd;
+      background-color: #ffffff;
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 1.5rem;
       color: var(--muted);
       font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0.75rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.25rem;
+      margin: 0.5rem 0;
     }
 
     footer a {
@@ -120,6 +235,17 @@
 </head>
 <body>
 
+  <!-- Navigation -->
+  <nav>
+    <a href="#" class="nav-brand">💧 DrinkWise</a>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#data-safety">Data Safety</a>
+      <!-- Ensure privacy-policy.html is uploaded in the same GitHub repository folder -->
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+  </nav>
+
   <!-- Hero Section -->
   <header>
     <div class="logo">💧</div>
@@ -127,12 +253,15 @@
     <p class="subtitle">
       Your intelligent daily hydration companion with climate-aware ICMR/NIN &amp; NASEM goals, virtual plant mascot, smart reminders, and Wear OS synchronization.
     </p>
-    <!-- Update href with your actual APK release link -->
-    <a href="#download" class="btn-primary">Download v1.0.0 APK 🚀</a>
+    <div class="cta-group">
+      <!-- Replace with your Google Play Store URL once live, or keep APK release link -->
+      <a href="#download" class="btn-primary">Download v1.0.0 APK 🚀</a>
+      <a href="privacy-policy.html" class="btn-secondary">Privacy Policy</a>
+    </div>
   </header>
 
   <!-- Features Grid -->
-  <main class="features-container">
+  <main id="features" class="features-container">
     <section class="feature-card">
       <h3>🌊 3D Wave Gauge</h3>
       <p>Interactive real-time fluid progress visualization with tactile haptic feedback.</p>
@@ -164,14 +293,37 @@
     </section>
   </main>
 
+  <!-- Google Play Required Disclosures -->
+  <section id="data-safety" class="compliance-container">
+    <div class="info-box disclaimer-box">
+      <h4>⚕️ Health &amp; Wellness Disclaimer</h4>
+      <p>
+        DrinkWise is designed strictly for general wellness and hydration tracking. While daily intake targets reference <strong>ICMR / NIN</strong> and <strong>NASEM</strong> dietary guidelines, this app does not provide medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional if you have kidney, heart, or fluid-restriction conditions.
+      </p>
+    </div>
+
+    <div class="info-box">
+      <h4>🔒 Data Privacy &amp; Deletion</h4>
+      <p>
+        Your biometric inputs (weight, activity level) and hydration logs are used solely to calculate personalized goals and generate your PDF/CSV reports. We do not sell your personal health data. To review our data practices or request data deletion, read our <a href="privacy-policy.html">Privacy Policy</a> or contact <a href="mailto:support@drinkwise.app">support@drinkwise.app</a>.
+      </p>
+    </div>
+  </section>
+
   <!-- Footer -->
   <footer>
-    <p>&copy; 2024 DrinkWise. Designed for wellness and health tracking.</p>
-    <p>
-      Compliant with ICMR / NIN and NASEM guidelines. 
-      <!-- Update href with your actual GitHub repository URL -->
-      <a href="https://github.com" target="_blank" rel="noopener">View on GitHub</a>
-    </p>
+    <div class="footer-inner">
+      <p><strong>DrinkWise: Hydration Tracker</strong> &bull; Compliant with ICMR / NIN and NASEM guidelines.</p>
+      
+      <div class="footer-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:support@drinkwise.app">Developer Support</a>
+        <a href="https://github.com" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+
+      <p>&copy; 2026 DrinkWise. Designed for wellness and health tracking.</p>
+    </div>
   </footer>
 
 </body>
