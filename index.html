@@ -25,7 +25,7 @@
       line-height: 1.6;
     }
     .container {
-      max-width: 960px;
+      max-width: 980px;
       margin: 0 auto;
       padding: 24px 20px;
     }
@@ -142,10 +142,10 @@
       background: rgba(255, 255, 255, 0.26);
     }
 
-    /* Features Grid */
+    /* Section Headings */
     .section-heading {
       text-align: center;
-      margin: 48px 0 24px;
+      margin: 52px 0 24px;
     }
     .section-heading h2 {
       font-size: 1.75rem;
@@ -156,21 +156,37 @@
       color: var(--muted);
       font-size: 0.98rem;
     }
+    .price-pill {
+      display: inline-block;
+      background: #fef3c7;
+      color: #b45309;
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 4px 14px;
+      border-radius: 999px;
+      margin-top: 8px;
+    }
+
+    /* Feature Cards */
     .features {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 20px;
     }
     .card {
       background: var(--surface);
-      padding: 26px;
+      padding: 24px;
       border-radius: 22px;
       box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
-      position: relative;
+      border: 1px solid rgba(226, 232, 240, 0.8);
       transition: transform 0.2s ease;
     }
     .card:hover {
       transform: translateY(-3px);
+    }
+    .card.pro-card {
+      border-color: rgba(0, 119, 182, 0.18);
+      background: linear-gradient(180deg, #ffffff 0%, #f8fcff 100%);
     }
     .card-top {
       display: flex;
@@ -181,10 +197,10 @@
     }
     .card h3 {
       color: var(--primary);
-      font-size: 1.15rem;
+      font-size: 1.12rem;
     }
     .badge {
-      font-size: 0.7rem;
+      font-size: 0.68rem;
       font-weight: 800;
       text-transform: uppercase;
       padding: 3px 9px;
@@ -202,13 +218,13 @@
     }
     .card p {
       color: var(--muted);
-      font-size: 0.95rem;
+      font-size: 0.94rem;
     }
 
-    /* Free vs Pro Comparison */
+    /* Free vs Pro Summary */
     .pricing-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 22px;
       margin-top: 20px;
     }
@@ -223,14 +239,24 @@
       border-color: var(--primary);
       background: linear-gradient(180deg, #ffffff 0%, #f0f9ff 100%);
     }
+    .plan-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 4px;
+    }
     .plan-title {
       font-size: 1.3rem;
       font-weight: 800;
       color: var(--text);
-      margin-bottom: 4px;
+    }
+    .plan-price {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--primary);
     }
     .plan-sub {
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       color: var(--muted);
       margin-bottom: 18px;
     }
@@ -239,7 +265,7 @@
       display: flex;
       flex-direction: column;
       gap: 10px;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       color: var(--text);
     }
     .plan-list li::before {
@@ -276,8 +302,9 @@
     <header>
       <div class="logo">💧 DrinkWise</div>
       <nav class="nav-links">
-        <a class="nav-link" href="#features">Features</a>
-        <a class="nav-link" href="#plans">Free vs Pro</a>
+        <a class="nav-link" href="#free-features">Free</a>
+        <a class="nav-link" href="#pro-features">Pro Features</a>
+        <a class="nav-link" href="#plans">Compare</a>
         <a class="nav-link" href="privacy-policy.html">Privacy Policy</a>
       </nav>
     </header>
@@ -297,69 +324,54 @@
             <strong>Google Play</strong>
           </span>
         </a>
-        <a class="btn-outline" href="#features">Explore Features</a>
+        <a class="btn-outline" href="#free-features">Explore Features</a>
       </div>
     </section>
 
-    <div id="features" class="section-heading">
-      <h2>Everything You Need to Stay Hydrated</h2>
-      <p>Scientifically tailored daily targets combined with delightful visual feedback.</p>
+    <!-- FREE FEATURES -->
+    <div id="free-features" class="section-heading">
+      <h2>Free Features</h2>
+      <p>Everything you need to build a consistent daily hydration habit.</p>
     </div>
 
     <section class="features">
       <div class="card">
         <div class="card-top">
-          <h3>🌊 3D Wave Gauge &amp; Custom Target</h3>
+          <h3>🌊 3D Wave Gauge</h3>
           <span class="badge badge-free">Free</span>
         </div>
-        <p>Interactive real-time fluid progress visualization with tactile haptic feedback and custom daily hydration targets.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-top">
-          <h3>📊 Bar Chart &amp; Quiet Hours</h3>
-          <span class="badge badge-free">Free</span>
-        </div>
-        <p>Track your daily intake trends with clear hydration bar charts, custom interval reminders, and night-mode quiet hours.</p>
+        <p>Interactive real-time fluid progress visualization with tactile haptic feedback.</p>
       </div>
 
       <div class="card">
         <div class="card-top">
           <h3>⚖️ Climate &amp; Biometrics</h3>
-          <span class="badge badge-pro">Pro</span>
+          <span class="badge badge-free">Free</span>
         </div>
-        <p>Smart goal calculation adapted to your body weight, activity, and Indian/Global climate.</p>
+        <p>Smart goal calculation adapted to weight, biological sex, activity, and Indian/Global climate.</p>
       </div>
 
       <div class="card">
         <div class="card-top">
-          <h3>🌱 Virtual Plant Mascot</h3>
-          <span class="badge badge-pro">Pro</span>
+          <h3>⏰ Smart Reminders</h3>
+          <span class="badge badge-free">Free</span>
         </div>
-        <p>Grow and flourish your digital plant companion as you reach your daily hydration milestones.</p>
+        <p>Customizable interval alerts with night-mode quiet hours, 3 free message tones &amp; sounds.</p>
       </div>
 
       <div class="card">
         <div class="card-top">
-          <h3>⏰ 12+ Audio Sound Effects</h3>
-          <span class="badge badge-pro">Pro</span>
+          <h3>📊 Basic History</h3>
+          <span class="badge badge-free">Free</span>
         </div>
-        <p>Unlock 12+ bundled soothing water, chime, and nature audio sound effects for your hydration reminders.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-top">
-          <h3>⌚ Wear OS &amp; PDF/CSV Export</h3>
-          <span class="badge badge-pro">Pro</span>
-        </div>
-        <p>Quickly log water from your smartwatch and export detailed analytics, streaks, badges, and PDF/CSV health records.</p>
+        <p>View your 1-day intake history bar chart to keep track of daily progress.</p>
       </div>
     </section>
 
-    <div id="plans" class="section-heading">
-      <h2>Simple, Transparent Plans</h2>
-      <p>Start free forever, or unlock the full DrinkWise Pro experience on Google Play.</p>
+    <!-- PRO FEATURES -->
+    <div id="pro-features" class="section-heading">
+      <h2>👑 Pro Version Features</h2>
+      <p>One-time purchase &middot; Lifetime access &middot; No subscription</p>
+      <span class="price-pill">$2.99 / Lifetime</span>
     </div>
 
-    <section class="pricing-grid">
-      <div class="plan-card">
