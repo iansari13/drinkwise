@@ -80,7 +80,7 @@
     }
     .hero p {
       font-size: 1.1rem;
-      max-width: 640px;
+      max-width: 660px;
       margin: 0 auto 28px;
       opacity: 0.95;
     }
@@ -156,18 +156,8 @@
       color: var(--muted);
       font-size: 0.98rem;
     }
-    .price-pill {
-      display: inline-block;
-      background: #fef3c7;
-      color: #b45309;
-      font-weight: 800;
-      font-size: 0.85rem;
-      padding: 4px 14px;
-      border-radius: 999px;
-      margin-top: 8px;
-    }
 
-    /* Feature Cards */
+    /* Unified Feature Cards (Identical layout for Free & Pro) */
     .features {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -175,18 +165,13 @@
     }
     .card {
       background: var(--surface);
-      padding: 24px;
+      padding: 26px;
       border-radius: 22px;
       box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
-      border: 1px solid rgba(226, 232, 240, 0.8);
       transition: transform 0.2s ease;
     }
     .card:hover {
       transform: translateY(-3px);
-    }
-    .card.pro-card {
-      border-color: rgba(0, 119, 182, 0.18);
-      background: linear-gradient(180deg, #ffffff 0%, #f8fcff 100%);
     }
     .card-top {
       display: flex;
@@ -197,10 +182,10 @@
     }
     .card h3 {
       color: var(--primary);
-      font-size: 1.12rem;
+      font-size: 1.15rem;
     }
     .badge {
-      font-size: 0.68rem;
+      font-size: 0.7rem;
       font-weight: 800;
       text-transform: uppercase;
       padding: 3px 9px;
@@ -218,61 +203,7 @@
     }
     .card p {
       color: var(--muted);
-      font-size: 0.94rem;
-    }
-
-    /* Free vs Pro Summary */
-    .pricing-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 22px;
-      margin-top: 20px;
-    }
-    .plan-card {
-      background: var(--surface);
-      border-radius: 24px;
-      padding: 30px;
-      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
-      border: 2px solid transparent;
-    }
-    .plan-card.pro {
-      border-color: var(--primary);
-      background: linear-gradient(180deg, #ffffff 0%, #f0f9ff 100%);
-    }
-    .plan-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      margin-bottom: 4px;
-    }
-    .plan-title {
-      font-size: 1.3rem;
-      font-weight: 800;
-      color: var(--text);
-    }
-    .plan-price {
-      font-size: 1.15rem;
-      font-weight: 800;
-      color: var(--primary);
-    }
-    .plan-sub {
-      font-size: 0.88rem;
-      color: var(--muted);
-      margin-bottom: 18px;
-    }
-    .plan-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      font-size: 0.94rem;
-      color: var(--text);
-    }
-    .plan-list li::before {
-      content: "✓ ";
-      color: var(--primary);
-      font-weight: 800;
-      margin-right: 6px;
+      font-size: 0.95rem;
     }
 
     footer {
@@ -302,17 +233,16 @@
     <header>
       <div class="logo">💧 DrinkWise</div>
       <nav class="nav-links">
-        <a class="nav-link" href="#free-features">Free</a>
+        <a class="nav-link" href="#free-features">Free Features</a>
         <a class="nav-link" href="#pro-features">Pro Features</a>
-        <a class="nav-link" href="#plans">Compare</a>
-        <a class="nav-link" href="privacy-policy.html">Privacy Policy</a>
+        <a class="nav-link" href="privacy-policy.html">Privacy Policy 🔒</a>
       </nav>
     </header>
 
     <section class="hero">
       <div class="hero-icon">💧</div>
       <h1>DrinkWise</h1>
-      <p>Your intelligent daily hydration companion with climate-aware ICMR/NIN &amp; NASEM goals, virtual plant mascot, smart reminders, and Wear OS synchronization.</p>
+      <p>Your intelligent daily hydration companion with climate-aware ICMR/NIN &amp; NASEM goals, virtual plant mascot, smart reminders, Wear OS sync, and professional PDF/CSV reports.</p>
       <div class="hero-actions">
         <!-- Replace YOUR_PACKAGE_NAME with your Google Play applicationId -->
         <a class="play-btn" href="https://google.com" target="_blank" rel="noopener">
@@ -324,14 +254,14 @@
             <strong>Google Play</strong>
           </span>
         </a>
-        <a class="btn-outline" href="#free-features">Explore Features</a>
+        <a class="btn-outline" href="#free-features">Explore Features 🚀</a>
       </div>
     </section>
 
-    <!-- FREE FEATURES -->
+    <!-- 🌟 FREE FEATURES -->
     <div id="free-features" class="section-heading">
-      <h2>Free Features</h2>
-      <p>Everything you need to build a consistent daily hydration habit.</p>
+      <h2>🌟 Free Features</h2>
+      <p>Core hydration tracking tools included free for everyone.</p>
     </div>
 
     <section class="features">
@@ -368,10 +298,56 @@
       </div>
     </section>
 
-    <!-- PRO FEATURES -->
+    <!-- 👑 PRO VERSION FEATURES ($2.99 / lifetime) -->
     <div id="pro-features" class="section-heading">
-      <h2>👑 Pro Version Features</h2>
+      <h2>👑 Pro Version Features ($2.99 / lifetime)</h2>
       <p>One-time purchase &middot; Lifetime access &middot; No subscription</p>
-      <span class="price-pill">$2.99 / Lifetime</span>
     </div>
 
+    <section class="features">
+      <div class="card">
+        <div class="card-top">
+          <h3>🥤 Custom Cup Presets</h3>
+          <span class="badge badge-pro">Pro</span>
+        </div>
+        <p>Quickly log using 200ml, 350ml, 500ml, 750ml, and 1000ml preset buttons.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <h3>🍵 Multiple Beverages</h3>
+          <span class="badge badge-pro">Pro</span>
+        </div>
+        <p>Track Tea, Coffee, Juice, Milk &amp; Electrolytes with customized hydration factors.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <h3>🎨 Exclusive Color Themes</h3>
+          <span class="badge badge-pro">Pro</span>
+        </div>
+        <p>Unlock Mint Fresh, Sunset Glow, and Midnight Glass professional color themes.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <h3>🌱 Virtual Plant Mascot</h3>
+          <span class="badge badge-pro">Pro</span>
+        </div>
+        <p>Grow and customize your digital plant companion (Cactus, Sakura, Bamboo, Sunflower).</p>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <h3>📊 Advanced Analytics &amp; Export</h3>
+          <span class="badge badge-pro">Pro</span>
+        </div>
+        <p>Unlock Day/Week/Month tabs, Pie charts, streaks, badges, and PDF &amp; CSV report downloads.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <h3>⌚ Wear OS Smartwatch Sync</h3>
+          <span class="badge badge-pro">Pro</span>
+        </div>
+        <p>Quickly log water intake right from your smartwatch with seamless synchronization.</p>
